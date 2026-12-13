@@ -1,0 +1,1200 @@
+{
+ "fuente": "PDF 'Tonalidades posibles en la trikitixa. Plantillas' (acordeonesdumboa.es/ficheros/tonalidades-posibles-en-la-trikitixa1605301931.pdf). Lectura de las imágenes del PDF (no tiene capa de texto para las notas).",
+ "convencion": {
+  "cada_boton": "[cerrando (mitad izquierda), abriendo (mitad derecha)]; 'isten'=cerrando, 'irekitzen'=abriendo, según la leyenda del PDF",
+  "orden": "de arriba abajo, tal como se imprime; el PDF no indica la octava de cada nota ni qué extremo es el grave",
+  "mano_izquierda": "12 botones en 6 filas de 2, un solo nombre por botón (sin separar cerrando/abriendo en el PDF). Sufijos m/M leídos como menor (inferencia: de cada nombre hay una versión con sufijo y otra sin él)"
+ },
+ "plantillas": {
+  "Sib/Mib": {
+   "filas_derecha": {
+    "Sib": [
+     [
+      "Do#",
+      "Si"
+     ],
+     [
+      "Mi",
+      "Fa#"
+     ],
+     [
+      "Fa",
+      "La"
+     ],
+     [
+      "Sib",
+      "Do"
+     ],
+     [
+      "Re",
+      "Mib"
+     ],
+     [
+      "Fa",
+      "Sol"
+     ],
+     [
+      "Sib",
+      "La"
+     ],
+     [
+      "Re",
+      "Do"
+     ],
+     [
+      "Fa",
+      "Mib"
+     ],
+     [
+      "Sib",
+      "Sol"
+     ],
+     [
+      "Re",
+      "La"
+     ],
+     [
+      "Fa",
+      "Do"
+     ]
+    ],
+    "Mib": [
+     [
+      "Mi",
+      "Fa#"
+     ],
+     [
+      "Do#",
+      "Si"
+     ],
+     [
+      "Sib",
+      "Re"
+     ],
+     [
+      "Mib",
+      "Fa"
+     ],
+     [
+      "Sol",
+      "Lab"
+     ],
+     [
+      "Sib",
+      "Do"
+     ],
+     [
+      "Mib",
+      "Re"
+     ],
+     [
+      "Sol",
+      "Fa"
+     ],
+     [
+      "Sib",
+      "Lab"
+     ],
+     [
+      "Mib",
+      "Do"
+     ],
+     [
+      "Sol",
+      "Re"
+     ]
+    ]
+   },
+   "mano_izquierda_filas": [
+    [
+     {
+      "etiqueta": "DOm",
+      "raiz": "Do",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "SOLM",
+      "raiz": "Sol",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "DO",
+      "raiz": "Do",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "SOL",
+      "raiz": "Sol",
+      "calidad": "mayor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "FAM",
+      "raiz": "Fa",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "SIBM",
+      "raiz": "Sib",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "FA",
+      "raiz": "Fa",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "SIB",
+      "raiz": "Sib",
+      "calidad": "mayor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "LABM",
+      "raiz": "Lab",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "MIBM",
+      "raiz": "Mib",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "LAB",
+      "raiz": "Lab",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "MIB",
+      "raiz": "Mib",
+      "calidad": "mayor"
+     }
+    ]
+   ]
+  },
+  "Do/Fa": {
+   "filas_derecha": {
+    "Do": [
+     [
+      "Re#",
+      "Do#"
+     ],
+     [
+      "Fa#",
+      "Sol#"
+     ],
+     [
+      "Sol",
+      "Si"
+     ],
+     [
+      "Do",
+      "Re"
+     ],
+     [
+      "Mi",
+      "Fa"
+     ],
+     [
+      "Sol",
+      "La"
+     ],
+     [
+      "Do",
+      "Si"
+     ],
+     [
+      "Mi",
+      "Re"
+     ],
+     [
+      "Sol",
+      "Fa"
+     ],
+     [
+      "Do",
+      "La"
+     ],
+     [
+      "Mi",
+      "Si"
+     ],
+     [
+      "Sol",
+      "Re"
+     ]
+    ],
+    "Fa": [
+     [
+      "Fa#",
+      "Sol#"
+     ],
+     [
+      "Re#",
+      "Do#"
+     ],
+     [
+      "Do",
+      "Mi"
+     ],
+     [
+      "Fa",
+      "Sol"
+     ],
+     [
+      "La",
+      "Sib"
+     ],
+     [
+      "Do",
+      "Re"
+     ],
+     [
+      "Fa",
+      "Mi"
+     ],
+     [
+      "La",
+      "Sol"
+     ],
+     [
+      "Do",
+      "Sib"
+     ],
+     [
+      "Fa",
+      "Re"
+     ],
+     [
+      "La",
+      "Mi"
+     ]
+    ]
+   },
+   "mano_izquierda_filas": [
+    [
+     {
+      "etiqueta": "REm",
+      "raiz": "Re",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "LAM",
+      "raiz": "La",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "RE",
+      "raiz": "Re",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "LA",
+      "raiz": "La",
+      "calidad": "mayor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "SOLM",
+      "raiz": "Sol",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "DOM",
+      "raiz": "Do",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "SOL",
+      "raiz": "Sol",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "DO",
+      "raiz": "Do",
+      "calidad": "mayor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "SIBM",
+      "raiz": "Sib",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "FAM",
+      "raiz": "Fa",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "SIB",
+      "raiz": "Sib",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "FA",
+      "raiz": "Fa",
+      "calidad": "mayor"
+     }
+    ]
+   ]
+  },
+  "Sol/Do": {
+   "filas_derecha": {
+    "Sol": [
+     [
+      "Sib",
+      "Sol#"
+     ],
+     [
+      "Do#",
+      "Mib"
+     ],
+     [
+      "Re",
+      "Fa#"
+     ],
+     [
+      "Sol",
+      "La"
+     ],
+     [
+      "Si",
+      "Do"
+     ],
+     [
+      "Re",
+      "Mi"
+     ],
+     [
+      "Sol",
+      "Fa#"
+     ],
+     [
+      "Si",
+      "La"
+     ],
+     [
+      "Re",
+      "Do"
+     ],
+     [
+      "Sol",
+      "Mi"
+     ],
+     [
+      "Si",
+      "Fa#"
+     ],
+     [
+      "Re",
+      "La"
+     ]
+    ],
+    "Do": [
+     [
+      "Do#",
+      "Mib"
+     ],
+     [
+      "Sib",
+      "Sol#"
+     ],
+     [
+      "Sol",
+      "Si"
+     ],
+     [
+      "Do",
+      "Re"
+     ],
+     [
+      "Mi",
+      "Fa"
+     ],
+     [
+      "Sol",
+      "La"
+     ],
+     [
+      "Do",
+      "Si"
+     ],
+     [
+      "Mi",
+      "Re"
+     ],
+     [
+      "Sol",
+      "Fa"
+     ],
+     [
+      "Do",
+      "La"
+     ],
+     [
+      "Mi",
+      "Si"
+     ]
+    ]
+   },
+   "mano_izquierda_filas": [
+    [
+     {
+      "etiqueta": "LAm",
+      "raiz": "La",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "MIM",
+      "raiz": "Mi",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "LA",
+      "raiz": "La",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "MI",
+      "raiz": "Mi",
+      "calidad": "mayor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "REM",
+      "raiz": "Re",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "SOLM",
+      "raiz": "Sol",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "RE",
+      "raiz": "Re",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "SOL",
+      "raiz": "Sol",
+      "calidad": "mayor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "FAM",
+      "raiz": "Fa",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "DOM",
+      "raiz": "Do",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "FA",
+      "raiz": "Fa",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "DO",
+      "raiz": "Do",
+      "calidad": "mayor"
+     }
+    ]
+   ]
+  },
+  "La/Re": {
+   "filas_derecha": {
+    "La": [
+     [
+      "Do",
+      "Sib"
+     ],
+     [
+      "Mib",
+      "Fa"
+     ],
+     [
+      "Mi",
+      "Sol#"
+     ],
+     [
+      "La",
+      "Si"
+     ],
+     [
+      "Do#",
+      "Re"
+     ],
+     [
+      "Mi",
+      "Fa#"
+     ],
+     [
+      "La",
+      "Sol#"
+     ],
+     [
+      "Do#",
+      "Si"
+     ],
+     [
+      "Mi",
+      "Re"
+     ],
+     [
+      "La",
+      "Fa#"
+     ],
+     [
+      "Do#",
+      "Sol#"
+     ],
+     [
+      "Mi",
+      "Si"
+     ]
+    ],
+    "Re": [
+     [
+      "Mib",
+      "Fa"
+     ],
+     [
+      "Do",
+      "Sib"
+     ],
+     [
+      "La",
+      "Do#"
+     ],
+     [
+      "Re",
+      "Mi"
+     ],
+     [
+      "Fa#",
+      "Sol"
+     ],
+     [
+      "La",
+      "Si"
+     ],
+     [
+      "Re",
+      "Do#"
+     ],
+     [
+      "Fa#",
+      "Mi"
+     ],
+     [
+      "La",
+      "Sol"
+     ],
+     [
+      "Re",
+      "Si"
+     ],
+     [
+      "Fa#",
+      "Do#"
+     ]
+    ]
+   },
+   "mano_izquierda_filas": [
+    [
+     {
+      "etiqueta": "SIm",
+      "raiz": "Si",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "FA#M",
+      "raiz": "Fa#",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "SI",
+      "raiz": "Si",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "FA#",
+      "raiz": "Fa#",
+      "calidad": "mayor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "MIM",
+      "raiz": "Mi",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "LAM",
+      "raiz": "La",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "MI",
+      "raiz": "Mi",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "LA",
+      "raiz": "La",
+      "calidad": "mayor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "SOLM",
+      "raiz": "Sol",
+      "calidad": "menor"
+     },
+     {
+      "etiqueta": "REM",
+      "raiz": "Re",
+      "calidad": "menor"
+     }
+    ],
+    [
+     {
+      "etiqueta": "SOL",
+      "raiz": "Sol",
+      "calidad": "mayor"
+     },
+     {
+      "etiqueta": "RE",
+      "raiz": "Re",
+      "calidad": "mayor"
+     }
+    ]
+   ]
+  }
+ },
+ "acordes_por_direccion_solo_por_notas": {
+  "Sib/Mib": {
+   "cerrando": {
+    "notas": [
+     "Do#",
+     "Fa",
+     "La#",
+     "Mi",
+     "Re",
+     "Re#",
+     "Sol"
+    ],
+    "acordes": {
+     "mayor": [
+      "Re#",
+      "La#"
+     ],
+     "menor": [
+      "Sol",
+      "La#"
+     ],
+     "dis": [
+      "Do#",
+      "Mi",
+      "Sol",
+      "La#"
+     ],
+     "sus2": [
+      "Re#"
+     ],
+     "sus4": [
+      "La#"
+     ],
+     "cuartal3": [
+      "Fa"
+     ],
+     "maj7": [
+      "Re#"
+     ],
+     "7": [
+      "Re#"
+     ],
+     "m7": [
+      "Sol"
+     ]
+    }
+   },
+   "abriendo": {
+    "notas": [
+     "Do",
+     "Fa",
+     "Fa#",
+     "La",
+     "Re",
+     "Re#",
+     "Si",
+     "Sol",
+     "Sol#"
+    ],
+    "acordes": {
+     "mayor": [
+      "Re",
+      "Fa",
+      "Sol",
+      "Sol#",
+      "Si"
+     ],
+     "menor": [
+      "Do",
+      "Re",
+      "Fa",
+      "Sol#",
+      "Si"
+     ],
+     "dis": [
+      "Do",
+      "Re",
+      "Re#",
+      "Fa",
+      "Fa#",
+      "Sol#",
+      "La",
+      "Si"
+     ],
+     "aum": [
+      "Re#",
+      "Sol",
+      "Si"
+     ],
+     "sus2": [
+      "Do",
+      "Fa",
+      "Sol"
+     ],
+     "sus4": [
+      "Do",
+      "Re",
+      "Sol"
+     ],
+     "cuartal3": [
+      "Re",
+      "Sol",
+      "La"
+     ],
+     "maj7": [
+      "Sol",
+      "Sol#"
+     ],
+     "7": [
+      "Re",
+      "Fa",
+      "Sol",
+      "Sol#",
+      "Si"
+     ],
+     "m7": [
+      "Re",
+      "Fa",
+      "Sol#",
+      "Si"
+     ]
+    }
+   }
+  },
+  "Do/Fa": {
+   "cerrando": {
+    "notas": [
+     "Do",
+     "Fa",
+     "Fa#",
+     "La",
+     "Mi",
+     "Re#",
+     "Sol"
+    ],
+    "acordes": {
+     "mayor": [
+      "Do",
+      "Fa"
+     ],
+     "menor": [
+      "Do",
+      "La"
+     ],
+     "dis": [
+      "Do",
+      "Re#",
+      "Fa#",
+      "La"
+     ],
+     "sus2": [
+      "Fa"
+     ],
+     "sus4": [
+      "Do"
+     ],
+     "cuartal3": [
+      "Sol"
+     ],
+     "maj7": [
+      "Fa"
+     ],
+     "7": [
+      "Fa"
+     ],
+     "m7": [
+      "La"
+     ]
+    }
+   },
+   "abriendo": {
+    "notas": [
+     "Do#",
+     "Fa",
+     "La",
+     "La#",
+     "Mi",
+     "Re",
+     "Si",
+     "Sol",
+     "Sol#"
+    ],
+    "acordes": {
+     "mayor": [
+      "Do#",
+      "Mi",
+      "Sol",
+      "La",
+      "La#"
+     ],
+     "menor": [
+      "Do#",
+      "Re",
+      "Mi",
+      "Sol",
+      "La#"
+     ],
+     "dis": [
+      "Do#",
+      "Re",
+      "Mi",
+      "Fa",
+      "Sol",
+      "Sol#",
+      "La#",
+      "Si"
+     ],
+     "aum": [
+      "Do#",
+      "Fa",
+      "La"
+     ],
+     "sus2": [
+      "Re",
+      "Sol",
+      "La"
+     ],
+     "sus4": [
+      "Re",
+      "Mi",
+      "La"
+     ],
+     "cuartal3": [
+      "Mi",
+      "La",
+      "Si"
+     ],
+     "maj7": [
+      "La",
+      "La#"
+     ],
+     "7": [
+      "Do#",
+      "Mi",
+      "Sol",
+      "La",
+      "La#"
+     ],
+     "m7": [
+      "Do#",
+      "Mi",
+      "Sol",
+      "La#"
+     ]
+    }
+   }
+  },
+  "Sol/Do": {
+   "cerrando": {
+    "notas": [
+     "Do",
+     "Do#",
+     "La#",
+     "Mi",
+     "Re",
+     "Si",
+     "Sol"
+    ],
+    "acordes": {
+     "mayor": [
+      "Do",
+      "Sol"
+     ],
+     "menor": [
+      "Mi",
+      "Sol"
+     ],
+     "dis": [
+      "Do#",
+      "Mi",
+      "Sol",
+      "La#"
+     ],
+     "sus2": [
+      "Do"
+     ],
+     "sus4": [
+      "Sol"
+     ],
+     "cuartal3": [
+      "Re"
+     ],
+     "maj7": [
+      "Do"
+     ],
+     "7": [
+      "Do"
+     ],
+     "m7": [
+      "Mi"
+     ]
+    }
+   },
+   "abriendo": {
+    "notas": [
+     "Do",
+     "Fa",
+     "Fa#",
+     "La",
+     "Mi",
+     "Re",
+     "Re#",
+     "Si",
+     "Sol#"
+    ],
+    "acordes": {
+     "mayor": [
+      "Re",
+      "Mi",
+      "Fa",
+      "Sol#",
+      "Si"
+     ],
+     "menor": [
+      "Re",
+      "Fa",
+      "Sol#",
+      "La",
+      "Si"
+     ],
+     "dis": [
+      "Do",
+      "Re",
+      "Re#",
+      "Fa",
+      "Fa#",
+      "Sol#",
+      "La",
+      "Si"
+     ],
+     "aum": [
+      "Do",
+      "Mi",
+      "Sol#"
+     ],
+     "sus2": [
+      "Re",
+      "Mi",
+      "La"
+     ],
+     "sus4": [
+      "Mi",
+      "La",
+      "Si"
+     ],
+     "cuartal3": [
+      "Mi",
+      "Fa#",
+      "Si"
+     ],
+     "maj7": [
+      "Mi",
+      "Fa"
+     ],
+     "7": [
+      "Re",
+      "Mi",
+      "Fa",
+      "Sol#",
+      "Si"
+     ],
+     "m7": [
+      "Re",
+      "Fa",
+      "Sol#",
+      "Si"
+     ]
+    }
+   }
+  },
+  "La/Re": {
+   "cerrando": {
+    "notas": [
+     "Do",
+     "Do#",
+     "Fa#",
+     "La",
+     "Mi",
+     "Re",
+     "Re#"
+    ],
+    "acordes": {
+     "mayor": [
+      "Re",
+      "La"
+     ],
+     "menor": [
+      "Fa#",
+      "La"
+     ],
+     "dis": [
+      "Do",
+      "Re#",
+      "Fa#",
+      "La"
+     ],
+     "sus2": [
+      "Re"
+     ],
+     "sus4": [
+      "La"
+     ],
+     "cuartal3": [
+      "Mi"
+     ],
+     "maj7": [
+      "Re"
+     ],
+     "7": [
+      "Re"
+     ],
+     "m7": [
+      "Fa#"
+     ]
+    }
+   },
+   "abriendo": {
+    "notas": [
+     "Do#",
+     "Fa",
+     "Fa#",
+     "La#",
+     "Mi",
+     "Re",
+     "Si",
+     "Sol",
+     "Sol#"
+    ],
+    "acordes": {
+     "mayor": [
+      "Do#",
+      "Mi",
+      "Fa#",
+      "Sol",
+      "La#"
+     ],
+     "menor": [
+      "Do#",
+      "Mi",
+      "Sol",
+      "La#",
+      "Si"
+     ],
+     "dis": [
+      "Do#",
+      "Re",
+      "Mi",
+      "Fa",
+      "Sol",
+      "Sol#",
+      "La#",
+      "Si"
+     ],
+     "aum": [
+      "Re",
+      "Fa#",
+      "La#"
+     ],
+     "sus2": [
+      "Mi",
+      "Fa#",
+      "Si"
+     ],
+     "sus4": [
+      "Do#",
+      "Fa#",
+      "Si"
+     ],
+     "cuartal3": [
+      "Do#",
+      "Fa#",
+      "Sol#"
+     ],
+     "maj7": [
+      "Fa#",
+      "Sol"
+     ],
+     "7": [
+      "Do#",
+      "Mi",
+      "Fa#",
+      "Sol",
+      "La#"
+     ],
+     "m7": [
+      "Do#",
+      "Mi",
+      "Sol",
+      "La#"
+     ]
+    }
+   }
+  }
+ }
+}
